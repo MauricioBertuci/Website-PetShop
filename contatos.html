@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mundo Pet - Contatos</title>
+    <link rel="shortcut icon" href="assets/cao.png" type="image/x-icon" />
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <a href="index.html">
+          <img
+          src="assets/logo.png"
+          id="logo"
+          alt="Imagem da Logo"
+          title="Mundo Pet"
+          width="200px"
+          />
+        </a>
+        <nav id="menu-principal">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="loja.html">Loja</a></li>
+            <li><a href="contatos.html">Contatos</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+      <main id="contatos">
+        <div class="container">
+          <h1>Contatos</h1>
+          <p>
+            Olá!, se você tiver alguma dúvida,sugestão, ou desejar agendar um
+            horário para o seu amado pet, preencha o formulário abaixo e
+            entraremos em contato o mais breve possível. Teremos o maior prazer em
+            atendê-los
+          </p>
+          
+          <form action="">
+            <label for="nome">Nome:</label>
+            <input type="text" name="nome" id="nome" required />
+            
+            <label for="telefone">Telefone: </label>
+            <input
+            type="tel"
+            name="telefone"
+            id="telefone"
+            required
+            maxlength="11"
+            placeholder="11999999999"
+            />
+            
+            <label for="email">E-mail:</label>
+            <input
+            type="email"
+            name="email"
+            id="email"
+            required
+            placeholder="exemplo@gmail.com"
+            />
+            
+            <label for="assunto">Assunto:</label>
+            <select name="assunto" id="assunto" required>
+              <option value="">Selecione:</option>
+              <option value="duvidas">Dúvidas</option>
+              <option value="reclamacoes">Reclamações</option>
+              <option value="sugestoes">Sugestões</option>
+              <option value="agendamentos">Agendamento</option>
+              <option value="outros">Outros</option>
+            </select>
+            
+            <label for="mensagem">Mensagem:</label>
+            <textarea required name="mensagem" id="mensagem"></textarea>
+            <button>Enviar</button>
+        
+
+          </form>
+        </div>
+          
+        <div id="mapa">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14632.245722901162!2d-46.623105248090646!3d-23.530292837342323!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce58f900900001%3A0x5b683fa7d6899c85!2sMundo%20Pet!5e0!3m2!1spt-BR!2sbr!4v1743790167175!5m2!1spt-BR!2sbr"
+            width="100%"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="container">
+        <p>Todos os direitos reservados &copy; 2025</p>
+        <div id="midias-sociais">
+          <a href="https://instagram.com" target="_blank">
+            <img
+              src="assets/instagram.png"
+              alt="Logo instagram"
+              title="Siga-nos no instagram"
+            />
+          </a>
+          <a href="https://wa.me/5511913280857">
+            <img
+              src="assets/whatsapp.png"
+              alt="Logo whatsapp"
+              title="Fale conosco no whatsapp"
+            />
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
